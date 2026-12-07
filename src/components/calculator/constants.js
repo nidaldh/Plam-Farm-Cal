@@ -13,3 +13,63 @@ export const BASE_DATA = {
   Nov: { Y1: 1.83, Y2: 2.29, Y3: 2.86, Y4: 3.58, Y5: 4.48, Y6: 5.60, Y7: 7.00 },
   Dec: { Y1: 0.53, Y2: 0.66, Y3: 0.82, Y4: 1.02, Y5: 1.28, Y6: 1.60, Y7: 2.00 },
 };
+
+export const MONTHS = [
+  { key: 'Jan', label: 'January', days: 31 },
+  { key: 'Feb', label: 'February', days: 28 },
+  { key: 'Mar', label: 'March', days: 31 },
+  { key: 'Apr', label: 'April', days: 30 },
+  { key: 'May', label: 'May', days: 31 },
+  { key: 'Jun', label: 'June', days: 30 },
+  { key: 'Jul', label: 'July', days: 31 },
+  { key: 'Aug', label: 'August', days: 31 },
+  { key: 'Sep', label: 'September', days: 30 },
+  { key: 'Oct', label: 'October', days: 31 },
+  { key: 'Nov', label: 'November', days: 30 },
+  { key: 'Dec', label: 'December', days: 31 },
+];
+
+export const YEAR_OPTIONS = ['Y1', 'Y2', 'Y3', 'Y4', 'Y5', 'Y6', 'Y7'];
+
+export const DEFAULT_STATE = {
+  config: {
+    wellSalinity: 4500,
+    desalSalinity: 100,
+    targetSalinity: 1200,
+    storageDays: 7,
+    pondDepth: 4,
+    supplyPondDepth: 4,
+  },
+  palmsPerDunum: 15,
+  plots: [
+    { id: 1, name: 'Plot 333', dunums: 51, existingTrees: 734 },
+    { id: 2, name: 'Plot 384', dunums: 80, existingTrees: 1194 },
+    { id: 3, name: 'Plot 352', dunums: 200 },
+    { id: 4, name: 'Plot 302', dunums: 30.6 },
+    { id: 5, name: 'Plot 304', dunums: 47 },
+  ],
+  roUnits: [
+    { id: 1, name: 'RO Unit 1', capacity: 90, inputCapacity: 120 },
+    { id: 2, name: 'RO Unit 2', capacity: 35, inputCapacity: 47 },
+  ],
+  wells: [
+    { id: 1, name: 'Well 1', capacity: 40 },
+    { id: 2, name: 'Well 2', capacity: 40 },
+    { id: 3, name: 'Well 3', capacity: 40 },
+    { id: 4, name: 'Well 4', capacity: 40 },
+    { id: 5, name: 'Well 5', capacity: 40 },
+  ],
+  scenarios: [
+    {
+      id: 1,
+      name: 'All Plots',
+      plotIds: [1, 2, 3, 4, 5],
+      roIds: [1, 2],
+      wellIds: [1, 2, 3, 4, 5],
+      numPonds: 1,
+      roRunDays: 7,
+      supplyBufferHours: 12,
+      customPeakDemand: 0,
+    },
+  ],
+};
